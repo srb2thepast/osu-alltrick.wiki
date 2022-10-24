@@ -17,6 +17,8 @@ When to use 2^(1/x) curves ->
 
 # Understanding Strain
 
+# How to make a Strain Calc
+
 Combining multiple curves
 Aim Branch:
 
@@ -26,4 +28,3 @@ Sine and Cosine
 Speed Branch:
 BPM's relation to 2^x curves
 The island method (and understanding Xexxar's Rhythm Calc)
-
