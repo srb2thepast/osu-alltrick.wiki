@@ -24,6 +24,6 @@ How to use angles in calcs
 Sine and Cosine
 
 Speed Branch:
-The island method (and understanding Xexxar's Rhythm Calc)
 BPM's relation to 2^x curves
+The island method (and understanding Xexxar's Rhythm Calc)
 
