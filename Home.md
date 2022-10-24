@@ -14,6 +14,9 @@ Combining two curves ->
 When to use 1/x curves -> 
 When to use 2^x curves -> 2^x VS x^2
 When to use 2^(1/x) curves -> 
+
+# Understanding Strain
+
 Combining multiple curves
 Aim Branch:
 
