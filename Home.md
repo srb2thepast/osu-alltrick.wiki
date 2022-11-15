@@ -21,10 +21,12 @@ When to use 2^(1/x) curves ->
 
 Combining multiple curves
 Aim Branch:
+Universal Truths (ex. Aim difficulty from c0 to c1 where angle = 180 increases linearly based off distance)
 
 How to use angles in calcs
 Sine and Cosine
 
 Speed Branch:
+Universal Truths (ex. Tapping difficulty from c0 to c1 is not linear.)
 BPM's relation to 2^x curves
 The island method (and understanding Xexxar's Rhythm Calc)
